@@ -1,0 +1,7 @@
+# gaming-price-scout – pinned dependencies
+# Install with: pip install -r requirements.txt
+
+requests==2.32.3
+beautifulsoup4==4.12.3
+lxml==5.2.2          # faster HTML parser for BeautifulSoup
+python-dotenv==1.0.1 # optional – for .env-based config overrides
